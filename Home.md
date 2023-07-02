@@ -1,5 +1,7 @@
 Linus commands wiki!
 
+Automate code python and bash (Imp)*
+
 Two ways:
 
 lsof -i :port -S
