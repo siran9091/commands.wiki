@@ -1,6 +1,6 @@
 Linus commands wiki!
 
-Automate code **python** and **bash **(Imp)*
+Automate code **python** and **bash** (Imp)*
 
 Two ways:
 
